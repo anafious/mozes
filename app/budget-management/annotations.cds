@@ -1,0 +1,1 @@
+using contractManagementSrv as service from '../../srv/service';

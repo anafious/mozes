@@ -1,0 +1,6 @@
+ID;targetAmount;Currency_code;spentAmount;budgetStatus;contract_ID
+2ca4ef3c-9a60-43d6-99c5-cfda69fd0ad7;250000.00;USD;87500.00;On Track;ef7416dd-9bdf-490d-9449-8090b9ceee4c
+89961289-8ae3-4484-99e0-1aa0e6c66e46;500000.00;USD;425000.00;Near Limit;a70a0539-3741-4fa5-ae9a-e8760a48d0ef
+15d9cadf-e9f8-423f-913b-03b87a1419ca;150000.00;USD;45000.00;Under Budget;066c981f-7f6a-484d-8a19-67bbf04d5cbf
+5ae3212d-2c74-487f-b74f-e85bc5887849;75000.00;USD;75000.00;Exceeded;d156025e-4db7-42da-8572-1a3e2628c813
+dcb6995d-47be-4a56-a405-ef149375e912;300000.00;USD;180000.00;On Track;65422c85-8bfd-4ffb-a239-ab41e64e55cd

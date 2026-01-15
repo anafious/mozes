@@ -1,0 +1,6 @@
+ID;contractNumber;title;startDate;endDate;status;contractTerms;supplier_ID
+ef7416dd-9bdf-490d-9449-8090b9ceee4c;CTR-2024-001;IT Equipment Supply Agreement;2024-01-01;2024-12-31;Active;Annual supply of laptops, monitors and peripherals with 24/7 support;318695a0-7deb-4c74-889e-ce5264af3e16
+a70a0539-3741-4fa5-ae9a-e8760a48d0ef;CTR-2024-002;Manufacturing Equipment Contract;2024-02-15;2025-02-14;Active;Supply and maintenance of industrial machinery and spare parts;b2f9df02-0596-4c27-9411-5c13a390644e
+066c981f-7f6a-484d-8a19-67bbf04d5cbf;CTR-2024-003;Electronic Components Supply;2024-03-01;2024-08-31;Active;Delivery of semiconductors and electronic components for production;79eb5e71-3f6e-4d5b-90fa-fb7a58de6a77
+d156025e-4db7-42da-8572-1a3e2628c813;CTR-2023-045;Logistics Services Agreement;2023-06-01;2024-05-31;Expired;Transportation and warehousing services for finished goods;a6b2417c-b41d-4aea-abd7-2859ccc2d42b
+65422c85-8bfd-4ffb-a239-ab41e64e55cd;CTR-2024-004;Raw Materials Supply Contract;2024-01-15;2024-12-31;Active;Monthly delivery of steel, aluminum and composite materials;256a9921-aa65-4e81-905e-adb154b633cb

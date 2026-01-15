@@ -1,0 +1,6 @@
+ID;name;contactEmail;contactPhone;status;registrationNumber;address
+318695a0-7deb-4c74-889e-ce5264af3e16;TechnoSupply Corp;contact@technosupply.com;+1-555-0123;Active;REG-001-2023;123 Industrial Ave, Tech City, TC 12345
+b2f9df02-0596-4c27-9411-5c13a390644e;Global Manufacturing Ltd;info@globalmanuf.com;+1-555-0456;Active;REG-002-2023;456 Factory Blvd, Manufacturing Hub, MH 67890
+79eb5e71-3f6e-4d5b-90fa-fb7a58de6a77;Premium Components Inc;sales@premiumcomp.com;+1-555-0789;Active;REG-003-2023;789 Component St, Parts Valley, PV 11111
+a6b2417c-b41d-4aea-abd7-2859ccc2d42b;Swift Logistics Solutions;contact@swiftlogistics.com;+1-555-0321;Inactive;REG-004-2022;321 Logistics Lane, Transport City, TC 22222
+256a9921-aa65-4e81-905e-adb154b633cb;Quality Materials Group;procurement@qualitymaterials.com;+1-555-0654;Active;REG-005-2023;654 Materials Rd, Supply District, SD 33333
